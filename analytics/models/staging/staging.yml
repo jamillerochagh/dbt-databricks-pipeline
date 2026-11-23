@@ -30,8 +30,6 @@ models:
         description: Raw relative posted time ('10 hours ago'), kept unparsed - search_date carries the time axis; parsing it is a supporter exercise.
       - name: job_salary
         description: Raw salary text, unparsed for now.
-      - name: job_extensions_raw
-        description: Raw extensions JSON - the benefits flags live in here, unparsed for now.
 
   - name: stg_job_skills
     description: >
