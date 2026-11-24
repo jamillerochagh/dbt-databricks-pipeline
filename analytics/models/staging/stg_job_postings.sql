@@ -1,3 +1,5 @@
+{#
+Temporarily disabled: advanced model requires the parse_salary macro.
 {% set extension_keywords = [
     'Health insurance',
     'Dental insurance',
@@ -66,6 +68,8 @@ cleaned AS (
 )
 
 SELECT * FROM cleaned
+#}
+
 WITH source AS (
     SELECT *
     FROM {{ source('jobs', 'raw_job_postings') }}
