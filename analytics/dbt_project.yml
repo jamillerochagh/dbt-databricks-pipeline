@@ -9,11 +9,6 @@ clean-targets:
   - "target"
   - "dbt_packages"
 
-seeds:
-  # Builds seeds into '<your_schema_name>_raw'
-  analytics:
-    +schema: raw
-
 models:
   analytics:
     +persist_docs:
@@ -30,3 +25,6 @@ models:
     marts:
       +materialized: table
       +schema: marts
+seeds:
+  analytics:
+    +schema: seeds
