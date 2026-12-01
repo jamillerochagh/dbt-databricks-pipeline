@@ -81,6 +81,8 @@ I also learned to keep credentials out of version control and to validate transf
 
 ## Repository structure
 
+https://jamillerochagh.github.io/dbt-databricks-pipeline/
+
 ```text
 analytics/
 ├── analyses/       # Skill-demand query
